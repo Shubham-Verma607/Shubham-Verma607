@@ -29,7 +29,12 @@ I’m a B.Tech student and aspiring Data Analyst focused on turning data into me
 ### 🛒 [Amazon Sales Dashboard](https://github.com/Shubham-Verma607/amazon-sales-dashboard)
 Interactive Power BI dashboard for analyzing sales performance, profitability, products, customers, payment modes, and shipping trends.
 
-**Tools:** `Power BI` `DAX` `Power Query` `Data Visualization`
+**Tools:** `Power BI` `DAX` `Power Query` 
+
+---
+
+### [ Customer Shopping Behavior Analysis](https://github.com/Shubham-Verma607/Customer-Shopping-Behavior-Analysis)
+Customer Shopping Behavior Analysis is an end-to-end Data Analytics project focused on understanding customer purchasing patterns and shopping behavior.
 
 ---
 
